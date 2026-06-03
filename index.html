@@ -12,7 +12,7 @@
         <div class="header-content">
             <img id="logo" src="" alt="Logo CEPLAN" class="logo">
             <h1 id="header-title">Glosario de Términos</h1>
-            <p id="header-description">Explora eventos futuros.</p>
+            <p id="header-description">Explora riesgos y oportunidades.</p>
             <div class="theme-toggle-container">
                 <label class="switch">
                     <input type="checkbox" id="theme-toggle">
@@ -23,16 +23,17 @@
         </div>
     </header>
 
-    <!-- Modal para mostrar detalles del término -->
     <div id="termModal" class="modal">
         <div class="modal-content">
             <span class="close">&times;</span>
             <h2 id="modal-term-title"></h2>
-            <div id="modal-term-tematica" class="term-tematica"></div>
+            <div class="modal-badges">
+                <div id="modal-term-tematica" class="term-tematica"></div>
+                <div id="modal-term-type" class="term-type"></div>
+            </div>
             <p id="modal-term-description"></p>
         </div>
     </div>
-
 
     <section class="search-section">
         <div class="container">
@@ -40,15 +41,12 @@
         </div>
     </section>
 
-    <!-- Sección de botones para seleccionar la temática -->
     <section class="categories-section">
         <div class="container">
             <div class="categories" id="category-nav"></div>
         </div>
     </section>
 
-    <!-- Contenedor del glosario -->
-    <!-- Contenedor del glosario -->
     <section class="glosario-section">
         <div class="container">
             <div id="glosario" class="glosario-list"></div>
@@ -60,7 +58,5 @@
     </footer>
 
     <script src="scripts.js"></script>
-    
-
 </body>
 </html>

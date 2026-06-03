@@ -528,3 +528,97 @@ input:checked + .slider:before {
 .light-mode .term p {
     color: #333;
 }
+
+/* =========================================================
+   Ajustes para estructura: Temática → Riesgos/Oportunidades
+   ========================================================= */
+.container {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+}
+
+.bloques-tematica {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.bloque-tipo {
+    background-color: #1e1e1e;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.light-mode .bloque-tipo {
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.subtitulo-bloque {
+    margin: 0 0 18px 0;
+    padding-bottom: 10px;
+    text-align: center;
+    font-size: 1.35rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.light-mode .subtitulo-bloque {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.12);
+}
+
+.term {
+    cursor: pointer;
+}
+
+.term-type-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #fff;
+}
+
+.term-type-label.riesgo {
+    background-color: #d84315;
+}
+
+.term-type-label.oportunidad {
+    background-color: #2e7d32;
+}
+
+.modal-badges {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+#modal-term-type.riesgo {
+    background-color: #d84315;
+}
+
+#modal-term-type.oportunidad {
+    background-color: #2e7d32;
+}
+
+.empty-message {
+    color: #b0b0b0;
+    text-align: center;
+    font-style: italic;
+}
+
+.light-mode .empty-message {
+    color: #666;
+}
+
+@media (max-width: 900px) {
+    .bloques-tematica {
+        grid-template-columns: 1fr;
+    }
+}

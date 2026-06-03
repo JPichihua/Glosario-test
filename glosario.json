@@ -1,499 +1,457 @@
 {
   "titulo": "Glosario de términos",
-  "descripcion": "El presente tiene por finalidad presentar la definición de los eventos futuros identificados por el Centro Nacional de Planeamiento Estratégico (Ceplan) de acuerdo con las temáticas de estudio, los cuales serán empleados en la “Consulta técnica sobre eventos futuros que podrían afectar el desarrollo del perú (2026 - 2050)”",
+  "descripcion": "Riesgos y Oportunidades globales y nacionales para el Perú 2027-2037",
   "logo": "logo_ceplan.png",
   "logo_dark": "logo_ceplan_dark.png",
   "tematicas": {
-    "Ambiente": {
-      "color": "#4CAF50",
-      "terminos": [
-        {
-          "termino": "Extraordinario Fenómeno de El Niño",
-          "descripcion": "El Fenómeno de El Niño es un evento climático donde se calientan anormalmente las aguas del océano Pacífico ecuatorial, alterando el clima en todo el mundo."
-        },
-        {
-          "termino": "Erupción volcánica de gran magnitud",
-          "descripcion": "La actividad volcánica extrema puede desencadenar una erupción de gran magnitud."
-        },
-        {
-          "termino": "Uso de la justicia a favor de la acción climática",
-          "descripcion": "El uso de la justicia a favor de la acción climática consiste en emplear tribunales para exigir que gobiernos y empresas reduzcan emisiones, protejan el ambiente y respeten derechos relacionados con el cambio climático."
-        },
-        {
-          "termino": "Fracaso de la acción climática",
-          "descripcion": "El fracaso de la acción climática se refiere a la incapacidad de los líderes mundiales para tomar medidas suficientes y urgentes frente al cambio climático, a pesar de las advertencias científicas. Esto ha provocado impactos graves e inevitables como olas de calor, huracanes, inundaciones y pérdida de biodiversidad."
-        },
-        {
-          "termino": "Aparición de zonas no habitables por temperaturas extremas",
-          "descripcion": "El calor extremo combinado con alta humedad puede exceder la capacidad humana de termorregulación, creando zonas geográficas inhabitables. Estas condiciones ya amenazan regiones como el Sahel, el sur de Asia y Oriente Medio."
-        },
-        {
-          "termino": "Regeneración natural de ecosistemas degradados por proyectos bioeconómicos",
-          "descripcion": "Se refiere a la recuperación activa y sostenible de entornos naturales dañados por actividades humanas, como la agricultura intensiva o la explotación de recursos, mediante prácticas que restauran la biodiversidad."
-        },
-        {
-          "termino": "Abandono de zonas costeras por aumento del nivel del mar",
-          "descripcion": "Se refiere al desplazamiento forzado de comunidades humanas debido al avance del mar, provocado por el derretimiento de glaciares y la expansión térmica de los océanos."
-        },
-        {
-          "termino": "Transformación del Amazonas en sabana por pérdida de humedad",
-          "descripcion": "La transformación del Amazonas en sabana ocurre por la pérdida de humedad provocada por la deforestación, incendios y sequías prolongadas."
-        },
-        {
-          "termino": "Colapso de biodiversidad andina por sobreexplotación",
-          "descripcion": "Ocurre cuando los recursos naturales son extraídos a un ritmo mayor al que pueden regenerarse, lo que lleva a la disminución acelerada de especies y ecosistemas."
-        },
-        {
-          "termino": "La era post-plástico",
-          "descripcion": "Es una etapa emergente en la que la sociedad transita hacia modelos económicos y tecnológicos que reducen drásticamente el uso de plásticos. Implica sustituir materiales plásticos por alternativas sostenibles, mejorar el reciclaje y fomentar la reutilización, impulsando así una economía circular."
-        }
-      ]
-    },
-    "Salud, Biotecnología y Bioseguridad": {
-      "color": "#00BCD4",
-      "terminos": [
-        {
-          "termino": "Liberación de patógenos por deshielo de glaciares",
-          "descripcion": "El deshielo de glaciares por el cambio climático libera patógenos antiguos atrapados por milenios."
-        },
-        {
-          "termino": "Transformación del sistema de salud hacia hospitales virtuales",
-          "descripcion": "Hospitales virtuales reemplazan modelos tradicionales. IA, sensores y telemedicina descentralizan la atención, mejorando acceso y eficiencia."
-        },
-        {
-          "termino": "Amenaza de bioterrorismo con patógenos modificados",
-          "descripcion": "Bioterrorismo es cuando el uso de patógenos modificados genéticamente se convierten en armas de destrucción masiva."
-        },
-        {
-          "termino": "Normalización de la cirugía robótica",
-          "descripcion": "Precisión quirúrgica aumentada por inteligencia artificial redefine la medicina moderna. Robots autónomos, realidad aumentada y telecirugía permiten intervenciones mínimamente invasivas."
-        },
-        {
-          "termino": "Resurgimiento de especies extintas mediante biotecnología",
-          "descripcion": "La clonación y edición genética traen de vuelta a criaturas desaparecidas."
-        },
-        {
-          "termino": "Contaminación silenciosa de los alimentos",
-          "descripcion": "Pesticidas, microplásticos y metales pesados se infiltran en la cadena alimentaria."
-        },
-        {
-          "termino": "Longevidad extrema con biotecnología avanzada",
-          "descripcion": "Terapias génicas, senolíticos y reprogramación celular abren la puerta a extender radicalmente la vida humana."
-        },
-        {
-          "termino": "Normalización del biohacking",
-          "descripcion": "La modificación del cuerpo humano mediante implantes, edición genética y tecnología biomédica se expande más allá del ámbito clínico."
-        },
-        {
-          "termino": "Descontrol por agentes biológicos sintéticos",
-          "descripcion": "La biología sintética permite crear organismos artificiales con rapidez y precisión."
-        },
-        {
-          "termino": "Creación de superhumanos o superespecies",
-          "descripcion": "La manipulación genética y la fusión hombre-máquina están allanando el camino hacia seres con capacidades superiores."
-        },
-        {
-          "termino": "Incontrolables pandemias más graves",
-          "descripcion": "La combinación de globalización, presión ecológica y biotecnología eleva la probabilidad de pandemias."
-        },
-        {
-          "termino": "Cambios epigenéticos por polución del aire",
-          "descripcion": "La contaminación del aire está generando cambios epigenéticos en el ADN humano, afectando la expresión genética sin alterar su secuencia."
-        }
-      ]
-    },
-    "Sociedad y Estilos de vida": {
-      "color": "#FF9800",
-      "terminos": [
-        {
-          "termino": "Expansión de la ansiedad climática",
-          "descripcion": "La ansiedad climática crece entre jóvenes que ven su futuro marcado por la crisis ambiental. Decisiones como tener hijos o migrar reflejan una preocupación existencial."
-        },
-        {
-          "termino": "Propagación de bots como influencers ocultos",
-          "descripcion": "La propagación de bots impulsados por IA está manipulando la opinión pública y distorsionando el entorno digital sin que los usuarios lo perciban."
-        },
-        {
-          "termino": "Extinción de idiomas originarios",
-          "descripcion": "La extinción de idiomas originarios implica la pérdida de saberes ancestrales, identidad cultural y diversidad lingüística."
-        },
-        {
-          "termino": "Normalización de la educación inmersiva",
-          "descripcion": "La educación inmersiva está transformando el aprendizaje al integrar realidad virtual, aumentada e inteligencia artificial en entornos interactivos."
-        },
-        {
-          "termino": "Emergen movimientos juveniles hiperconectados",
-          "descripcion": "Los movimientos juveniles hiperconectados usan redes sociales como plataformas clave para el activismo y la participación cívica."
-        },
-        {
-          "termino": "Sistemas autónomos de crianza y educación",
-          "descripcion": "Surgen sistemas autónomos de crianza y educación que promueven el desarrollo infantil a través de hábitos diarios, decisiones propias y rutinas."
-        },
-        {
-          "termino": "Polarización religiosa o ideológica extrema",
-          "descripcion": "La polarización religiosa o ideológica extrema se manifiesta cuando disminuye el espacio intermedio entre grupos muy religiosos y no religiosos, y se intensifican las diferencias."
-        },
-        {
-          "termino": "Revoluciones digitales impulsadas por ciudadanía aumentada",
-          "descripcion": "Las revoluciones digitales impulsadas por ciudadanía aumentada surgen cuando tecnologías avanzadas y métodos participativos transforman la gestión urbana y ambiental, empoderando a la población para influir activamente en decisiones públicas."
-        },
-        {
-          "termino": "Mayor demanda por parte de comensales sostenibles",
-          "descripcion": "Refleja una creciente conciencia sobre el impacto ambiental de la alimentación, impulsando a productores y marcas a adoptar prácticas responsables."
-        },
-        {
-          "termino": "Surgimientos de estilos de vida líquidos (Liquid Lifestyles)",
-          "descripcion": "El surgimiento de estilos de vida líquidos prioriza lo momentáneo sobre lo permanente."
-        },
-        {
-          "termino": "Surgimiento de una humanidad ermitaña",
-          "descripcion": "El surgimiento de una humanidad ermitaña describe un cambio hacia el aislamiento social, exacerbada por la pandemia y reforzada por estilos de vida digitales."
-        }
-        
-      ]
-    },
-    "Democracia y Gobernabilidad": {
-      "color": "#3F51B5",
-      "terminos": [
-        {
-          "termino": "Guerra civil por convulsión social",
-          "descripcion": "Describe el estallido violento interno provocado por desigualdad extrema, colapso institucional y polarización."
-        },
-        {
-          "termino": "Captura criminal del Estado y pérdida del control territorial en el Perú",
-          "descripcion": "Describe cómo redes delictivas dominan instituciones clave, instaurando un poder paralelo en regiones estratégicas."
-        },
-        {
-          "termino": "Fragilidad del Estado de derecho en el Perú",
-          "descripcion": "La fragilidad del Estado de derecho en el Perú se manifiesta en la captura institucional, la corrupción sistémica y la impunidad, lo que debilita la gobernabilidad y la aplicación de la ley."
-        },
-        {
-          "termino": "Fin de la democracia y retorno al autoritarismo",
-          "descripcion": "El retroceso democrático y el auge del autoritarismo reflejan un cambio hacia gobiernos centralizados."
-        },
-        {
-          "termino": "Desarrollo de políticas e instituciones inclusivas",
-          "descripcion": "El desarrollo de políticas e instituciones inclusivas busca garantizar la participación equitativa de todos los grupos sociales en la toma de decisiones."
-        },
-        {
-          "termino": "Adopción de la democracia líquida",
-          "descripcion": "La democracia líquida combina participación directa y delegada, permitiendo a los ciudadanos decidir o transferir su voto de forma flexible."
-        },
-        {
-          "termino": "Imposición de Régimen de excepción prolongado",
-          "descripcion": "Refleja un uso extendido y controvertido de medidas extraordinarias, originalmente temporales, para restaurar el orden ante amenazas persistentes."
-        },
-        {
-          "termino": "Constitución de regiones autónomas o federalistas",
-          "descripcion": "El aumento de regiones autónomas o federalistas refleja el auge de movimientos separatistas que buscan mayor autogobierno o independencia."
-        },
-        {
-          "termino": "Red de Jueces automatizados y justicia predictiva",
-          "descripcion": "Integra inteligencia artificial en los sistemas judiciales para apoyar decisiones legales y agilizar procesos."
-        },
-        {
-          "termino": "Plataformas ciudadanas de fiscalización descentralizada de fiscalización del poder",
-          "descripcion": "Las plataformas ciudadanas de fiscalización descentralizada del poder son herramientas digitales que permiten a la ciudadanía monitorear y participar en la gobernanza."
-        }
-        
-      ]
-    },
-    "Economía, Finanzas y Empleo": {
+    "Económica": {
       "color": "#FFC107",
-      "terminos": [
+      "riesgos": [
         {
-          "termino": "Colapso económico en Estados Unidos",
-          "descripcion": "El colapso económico en Estados Unidos es una caída abrupta y severa de su sistema financiero y productivo."
+          "termino": "Fortalecimiento de las economías ilegales",
+          "descripcion": "Se refiere al aumento y expansión de actividades económicas que violan la ley, como el comercio de bienes y servicios prohibidos, la evasión fiscal, el lavado de dinero y la corrupción. Esta proliferación puede estar impulsada por la falta de regulación efectiva, la debilidad en la aplicación de la ley, y las altas ganancias potenciales de tales actividades."
         },
         {
-          "termino": "Prolongada recesión económica",
-          "descripcion": "La economía global entra en una fase de recesión prolongada, marcada por un crecimiento anémico, desaceleración del comercio, caída del consumo y pérdida de confianza en los mercados."
+          "termino": "Recesión prolongada de la economía",
+          "descripcion": "Etapa sostenida de contracción de la actividad económica caracterizada por una caída continua del PBI, el empleo, la inversión y el consumo. Una recesión prolongada puede debilitar la confianza empresarial y del consumidor, agravar la pobreza y la desigualdad, y limitar la capacidad del Estado para implementar políticas contracíclicas efectivas."
         },
         {
-          "termino": "Universalización de la renta básica",
-          "descripcion": "Proceso por el cual se extiende la implementación de un ingreso regular, incondicional y garantizado a toda la población."
+          "termino": "Paralización prolongada de la producción minera por conflictos sociales",
+          "descripcion": "Posibilidad de que la producción minera se detenga de forma permanente debido a conflictos sociales y ambientales. Esto puede suceder cuando las comunidades locales, los grupos ambientalistas y otros actores sociales se oponen a la explotación de recursos naturales por parte de las empresas mineras debido a preocupaciones por el impacto ambiental, la salud pública y los derechos de las comunidades locales."
         },
         {
-          "termino": "Crecimiento de startups en biotecnología andina",
-          "descripcion": "El crecimiento de startups en biotecnología andina se refiere al surgimiento de empresas innovadoras que utilizan recursos genéticos y conocimientos tradicionales de la región andina."
+          "termino": "Disminución sostenida de la inversión extranjera directa",
+          "descripcion": "Reducción prolongada en los flujos de capital foráneo orientados a la producción, debido a factores como la incertidumbre política, el deterioro del clima de negocios, barreras regulatorias, o conflictos sociales. Esto limita el acceso a tecnologías, financiamiento y generación de empleo de calidad, afectando el crecimiento económico sostenido."
         },
         {
-          "termino": "Consolidación de Perú como hub biotecnológico amazónico",
-          "descripcion": "Posicionamiento del país como centro regional de innovación y transferencia tecnológica en agricultura tropical amazónica."
+          "termino": "Rezago competitivo por baja innovación tecnológica en los sectores productivos.",
+          "descripcion": "Pérdida de competitividad de los sectores económicos debido a la limitada adopción de tecnologías modernas, baja inversión en investigación y desarrollo (I+D), y escasa articulación con los sistemas de innovación. Este rezago reduce la productividad, limita la diversificación productiva y restringe el acceso a mercados de mayor valor agregado, generando dependencia de actividades de bajo rendimiento."
         },
         {
-          "termino": "Dominio global de criptomonedas descentralizadas",
-          "descripcion": "Su crecimiento impulsa una economía digital sin intermediarios, basada en tecnología blockchain y finanzas descentralizadas."
+          "termino": "Desencadenamiento de una crisis financiera",
+          "descripcion": "Riesgo de que se produzca una crisis financiera debido a desequilibrios económicos, endeudamiento excesivo o inestabilidad en los mercados, lo que puede afectar el crédito, la inversión y el crecimiento, generando impactos en el empleo, ingresos y estabilidad económica."
         },
         {
-          "termino": "(Des)globalización",
-          "descripcion": "Proceso en el que la expansión de la integración global se desacelera o revierte parcialmente."
+          "termino": "Deterioro de la sostenibilidad fiscal y de la deuda pública",
+          "descripcion": "Riesgo de deterioro de la sostenibilidad fiscal y de la deuda pública por déficits persistentes, bajo crecimiento o mala gestión, afectando la capacidad del Estado para financiar servicios, inversión y estabilidad económica, y aumentando la vulnerabilidad ante crisis."
         },
         {
-          "termino": "Consolidación de BRICS+ como Alternativa Financiera Global",
-          "descripcion": "La consolidación de BRICS como alternativa financiera global refiere al fortalecimiento del bloque para reducir la dependencia."
+          "termino": "Interrupción de las cadenas de suministro críticas",
+          "descripcion": "Paralización continua y prolongada del conjunto de actividades, instalaciones y medios de distribución que son necesarios para desarrollar el proceso de comercialización de bienes en las economías del mundo."
         },
         {
-          "termino": "Pérdida de la hegemonía del dólar estadounidense",
-          "descripcion": "La desdolarización es el proceso mediante el cual se reduce gradualmente el uso del dólar estadounidense en transacciones comerciales, financieras y como moneda de reserva."
+          "termino": "Intensificación de tensiones y confrontaciones geoeconómicas",
+          "descripcion": "Riesgo de intensificación de tensiones y confrontaciones geoeconómicas por disputas comerciales, tecnológicas o de recursos, que afectan el comercio internacional, las inversiones y las cadenas de suministro, generando incertidumbre y desaceleración económica global."
+        },
+        {
+          "termino": "Crisis estructural del sector agrario",
+          "descripcion": "Riesgo de crisis estructural del sector agrario por baja productividad, limitada inversión y vulnerabilidad climática, afectando la producción, los ingresos rurales y la seguridad alimentaria, y generando mayor pobreza, migración y dependencia de importaciones."
+        },
+        {
+          "termino": "Desajuste laboral y escasez de talento",
+          "descripcion": "Riesgo de que la oferta de trabajadores no satisfaga la demanda del mercado laboral en competencias y habilidades, afectando la productividad, innovación y crecimiento económico, y generando mayor rotación y costos de formación, asociado a cambios tecnológicos y brechas educativas."
+        },
+        {
+          "termino": "Expansión del fraude y de los delitos financieros",
+          "descripcion": "Riesgo de incremento del fraude y delitos financieros como corrupción o lavado de dinero, afectando la estabilidad económica y la integridad del sistema financiero, reduciendo la confianza de inversionistas y ciudadanos, y asociado a débiles controles, supervisión insuficiente y baja cultura ética."
+        }
+      ],
+      "oportunidades": [
+              {
+          "termino": "Blockchain para la trazabilidad de los productos regionales",
+          "descripcion": "Uso de la tecnología blockchain para garantizar la transparencia en la cadena de suministro de productos regionales, desde su origen hasta su destino final. El blockchain es una tecnología que permite la creación de registros digitales seguros y descentralizados, lo que significa que cualquier información registrada en él es inmutable y no puede ser alterada."
+        },
+        {
+          "termino": "Desarrollo de parques industriales ecológicos",
+          "descripcion": "Promoción de espacios industriales diseñados bajo principios de sostenibilidad, donde empresas colaboran para gestionar eficientemente recursos como agua, energía y residuos. Estos parques industriales integran tecnologías limpias, reciclaje, infraestructura verde y planificación territorial inteligente, contribuyendo al crecimiento económico con menor impacto ambiental y mayor competitividad."
+        },
+        {
+          "termino": "Gran impulso del turismo verde",
+          "descripcion": "Se refiere a la expansión significativa y estratégica del turismo que se enfoca en la sostenibilidad ambiental y la conservación de la naturaleza. Este tipo de turismo promueve prácticas que minimizan el impacto negativo en el medio ambiente y las comunidades locales, al tiempo que fomenta la educación ambiental de los visitantes."
+        },
+        {
+          "termino": "Impulso de inversiones en infraestructura estratégica",
+          "descripcion": "Fomento de inversiones en obras de infraestructura clave para el desarrollo económico, como redes de transporte multimodal, energía, telecomunicaciones, puertos, aeropuertos y conectividad digital. Estas inversiones mejoran la competitividad, reducen costos logísticos, integran mercados regionales y atraen nuevas actividades productivas."
+        },
+        {
+          "termino": "Optimización de inversiones mediante IA",
+          "descripcion": "Uso de la inteligencia artificial (IA) para analizar grandes cantidades de datos y obtener información valiosa que puede ayudar a los inversores a tomar decisiones informadas y optimizar su cartera de inversiones."
+        },
+        {
+          "termino": "Universalización de la economía digital",
+          "descripcion": "Da cuenta sobre el proceso mediante el cual las actividades económicas, productivas, comerciales, financieras y de servicios incorporan masivamente tecnologías digitales, plataformas, datos e infraestructura conectada, ampliando el acceso a mercados, medios de pago, innovación y nuevos modelos de negocio para personas, empresas e instituciones."
+        },
+        {
+          "termino": "Mayor inserción en redes internacionales de producción",
+          "descripcion": "La mayor inserción en redes internacionales de producción es el proceso mediante el cual un país integra sus empresas en cadenas globales de valor, participando en distintas etapas productivas, mejorando competitividad, exportaciones, tecnología y acceso a mercados internacionales."
+        },
+        {
+          "termino": "Expansión del financiamiento para inversiones verdes ",
+          "descripcion": "Posibilidad de fomentar la inversión en proyectos y tecnologías que promuevan la sostenibilidad y la mitigación del cambio climático, como la energía renovable, la eficiencia energética, la movilidad sostenible, entre otros. De esta manera, se busca no solo reducir las emisiones de gases de efecto invernadero, sino también crear empleo y contribuir al desarrollo sostenible del país."
+        },
+        {
+          "termino": "Integración económica mediante clústeres regionales",
+          "descripcion": "Fortalecimiento de redes de empresas, instituciones y actores económicos que comparten un territorio y una especialización productiva común, generando sinergias que mejoran la productividad, la innovación y el desarrollo territorial. Esta integración fomenta la competitividad local, el desarrollo de proveedores, la articulación con universidades y centros tecnológicos, y una mejor inserción en mercados nacionales e internacionales."
+        },
+        {
+          "termino": "Mayor demanda por minerales y materiales alternativos",
+          "descripcion": "Hace referencia al incremento del uso de minerales no tradicionales, materiales sustitutos y nuevos insumos industriales que pueden reemplazar, complementar o reducir la dependencia de materiales convencionales en sectores como construcción, manufactura, energía, tecnología e infraestructura, bajo criterios de eficiencia, sostenibilidad e innovación."
+        },
+        {
+          "termino": "Expansión de inversiones y desarrollo en minería e hidrocarburos",
+          "descripcion": "Potencial de crecimiento económico y desarrollo social que puede generar la inversión en la explotación de recursos minerales e hidrocarburos en una región o localidad determinada. Esta inversión puede atraer empleos y mejorar la infraestructura y los servicios públicos, lo que a su vez puede generar un impacto positivo en la calidad de vida de las comunidades locales."
+        },
+        {
+          "termino": "Aprovechamiento de nuevas rutas del comercio internacional",
+          "descripcion": "Se refiere a la creación o utilización de itinerarios alternativos o adicionales para el movimiento transfronterizo de bienes, que pueden surgir debido a cambios geopolíticos, económicos o tecnológicos. Estas rutas pueden incluir nuevas conexiones marítimas, terrestres o aéreas y están diseñadas para optimizar la eficiencia logística, reducir costos y tiempos de envío, y responder a las demandas cambiantes del mercado global."
+        },
+        {
+          "termino": "Industrialización y refinación de minerales críticos",
+          "descripcion": "La industrialización y refinación de minerales críticos impulsa el desarrollo de capacidades locales en procesamiento de recursos estratégicos, generando empleo, valor agregado e inversión, fortaleciendo cadenas productivas y promoviendo autonomía tecnológica mediante políticas industriales e innovación."
+        },
+        {
+          "termino": "Desarrollo de la bioeconomía amazónica",
+          "descripcion": "El desarrollo de la bioeconomía amazónica de alto valor impulsa el uso sostenible de la biodiversidad, generando productos innovadores, empleo e ingresos, fortaleciendo cadenas de valor, promoviendo investigación y conservación, e integrando comunidades locales en modelos económicos responsables."
         }
       ]
     },
-    "Geopolítica": {
-      "color": "#C62828",
-      "terminos": [
+    "Tecnológica": {
+      "color": "#3F51B5",
+      "riesgos": [
         {
-          "termino": "Escalada de una guerra nuclear",
-          "descripcion": "La intensificación de conflictos geopolíticos y la escalada de tensiones entre potencias con armamento nuclear desencadenan un enfrentamiento con el uso de armas atómicas."
+          "termino": "Concentración del poder tecnológico",
+          "descripcion": "Refiere a la acumulación del control sobre tecnologías clave, infraestructuras y datos por un número reducido de empresas o entidades, lo cual puede limitar la competencia y la innovación en el sector. Esta concentración a menudo resulta en un mercado dominado por unos pocos actores grandes, que pueden influir en estándares tecnológicos, precios, y en el acceso al mercado para nuevas empresas."
         },
         {
-          "termino": "Ataques a satélites",
-          "descripcion": "Los satélites, esenciales para comunicaciones, defensa y economía digital, se han vuelto blancos estratégicos en conflictos y ciberataques."
+          "termino": "Incremento del uso malicioso de deepfakes",
+          "descripcion": "Refiere al aumento y diseminación de contenido audiovisual manipulado o generado por inteligencia artificial que imita de manera convincente a personas reales diciendo o haciendo cosas que nunca dijeron o hicieron. Esta tecnología puede utilizarse en campos como el entretenimiento y la educación, pero también presenta riesgos significativos al ser empleada para la desinformación, el fraude y la manipulación de la opinión pública."
         },
         {
-          "termino": "Extinción de la Unión Europea",
-          "descripcion": "La extinción de la Unión Europea podría darse por tensiones políticas, crisis económicas y el auge del nacionalismo."
+          "termino": "Dependencia excesiva de la tecnología y la automatización",
+          "descripcion": "Da cuenta sobre el uso intensivo y poco equilibrado de sistemas digitales, inteligencia artificial, algoritmos, plataformas y procesos automatizados, que puede reducir capacidades humanas, generar vulnerabilidades operativas, desplazar empleos, aumentar riesgos de fallas sistémicas y limitar la autonomía de personas, empresas e instituciones."
         },
         {
-          "termino": "Prolongada interrupción en la cadena de semiconductores",
-          "descripcion": "La fabricación global de semiconductores, esenciales para múltiples industrias, podría enfrentar interrupciones prolongadas debido a una combinación de tensiones globales."
+          "termino": "Vulneración de la ciberseguridad",
+          "descripcion": "Posibilidad de que los sistemas informáticos y tecnológicos del país sufran ataques cibernéticos y/o fallas en su seguridad, lo que podría generar la interrupción de servicios esenciales y la exposición de información confidencial."
         },
         {
-          "termino": "Guerra total en Oriente Medio",
-          "descripcion": "Las crecientes tensiones geopolíticas, disputas territoriales, conflictos religiosos y rivalidades entre potencias regionales podrían desencadenar una guerra de gran escala en Oriente Medio."
+          "termino": "Vulneración de la privacidad y uso indebido de datos personales",
+          "descripcion": "Riesgo de vulneración de la privacidad y uso indebido de datos personales por accesos no autorizados o gestión inadecuada, afectando derechos individuales y la confianza digital, con impactos en la seguridad, reputación y funcionamiento de instituciones y servicios."
         },
         {
-          "termino": "Guerra entre China y Taiwán",
-          "descripcion": "El conflicto latente entre China y Taiwán escala a una guerra abierta, con intervención militar directa y posibles enfrentamientos regionales."
+          "termino": "Fallas en servicios o infraestructura de TIC",
+          "descripcion": "Interrupción del funcionamiento de infraestructura tecnológica crítica, como Internet, satélites y redes de datos, causando una disrupción ampliamente extendida."
         },
         {
-          "termino": "Disolución de la OTAN",
-          "descripcion": "La Organización del Tratado del Atlántico Norte (OTAN) se desintegra como consecuencia de fracturas internas, cambios en la geopolítica global y la pérdida de consenso entre sus miembros."
+          "termino": "Desplazamiento de empleos por la automatización de procesos productivos",
+          "descripcion": "Posibilidad de que la automatización en la producción y los servicios generen una disrupción significativa en el mercado laboral, lo que podría llevar a una pérdida masiva de empleos en varios sectores. Esto podría tener consecuencias económicas y sociales negativas, como el aumento del desempleo, la reducción de los ingresos y la creciente desigualdad, entre otros factores."
+        }
+      ],
+      "oportunidades": [
+        {
+          "termino": "Mayor adopción de la Agricultura 4.0",
+          "descripcion": "Se refiere a la transformación tecnológica del sector agrícola mediante la integración de tecnologías digitales y automatizadas, inspirada en los principios de la Industria 4.0. Este desarrollo incluye el uso de sensores IoT (Internet de las Cosas), drones, robótica, inteligencia artificial y análisis de datos para optimizar procesos como la siembra, irrigación, fertilización y cosecha."
         },
         {
-          "termino": "Guerra entre las Coreas",
-          "descripcion": "El frágil equilibrio en la península de Corea colapsa y el conflicto entre Corea del Norte y Corea del Sur se reanuda con enfrentamientos militares a gran escala."
+          "termino": "Mayor adopción del cloud computing en procesos industriales",
+          "descripcion": "Se refiere a la integración creciente de la computación en la nube en la industria para optimizar y automatizar procesos de producción y gestión. Este desarrollo permite a las empresas acceder a recursos informáticos escalables y a demanda, como almacenamiento de datos, procesamiento y aplicaciones de software, sin la necesidad de infraestructura física costosa en sus instalaciones."
         },
         {
-          "termino": "Tercera guerra mundial",
-          "descripcion": "Las crecientes tensiones geopolíticas, la competencia por recursos estratégicos y el auge de conflictos regionales escalan hacia una guerra global con la participación de múltiples potencias militares."
+          "termino": "Potenciación e implementación de la IA en la generación de nuevas tecnologías",
+          "descripcion": "Posibilidad de utilizar la IA en el desarrollo de innovaciones tecnológicas y la mejora de procesos existentes. Con la creciente cantidad de datos disponibles y la capacidad de procesamiento de la computación en la nube, la IA se ha convertido en una herramienta poderosa para descubrir patrones y tendencias en los datos que de otra manera serían difíciles de detectar."
         },
         {
-          "termino": "Gigantes tecnológicos y la erosión de la soberanía global",
-          "descripcion": "El control estratégico de recursos críticos, como los microchips de alta gama, y el dominio de plataformas digitales por grandes empresas tecnológicas están redefiniendo el equilibrio de poder global."
+          "termino": "Fortalecimiento de la seguridad en transacciones digitales",
+          "descripcion": "Desarrollo de tecnologías y medidas que protejan de manera efectiva la información y los datos en línea, especialmente durante el proceso de transacciones financieras y comerciales. Esto puede incluir la implementación de sistemas de encriptación avanzados, autenticación multifactorial, biometría y tecnologías de reconocimiento facial."
         },
         {
-          "termino": "Guerra comercial sin cuartel y fin del libre comercio",
-          "descripcion": "El sistema de libre comercio global se desmorona a medida que las grandes potencias entran en una guerra comercial total."
+          "termino": "Transformación digital de las mypes",
+          "descripcion": "Proceso mediante el cual las micro y pequeñas empresas incorporan tecnologías digitales en sus operaciones, producción, comercialización y relación con los clientes. Esta transformación permite mejorar la eficiencia, ampliar mercados, reducir costos y adaptarse a nuevas demandas del entorno competitivo."
         },
         {
-          "termino": "Política del más fuerte vuelve a imperar en el mundo",
-          "descripcion": "El mundo entra en una nueva era de realpolitik, donde la diplomacia y el multilateralismo pierden relevancia frente a la imposición del poder militar, económico y tecnológico por parte de las grandes potencias."
+          "termino": "Desarrollo ético de la biotecnología y bioingeniería",
+          "descripcion": "El desarrollo ético de la biotecnología y bioingeniería implica aplicar avances científicos respetando principios de seguridad, sostenibilidad y equidad, promoviendo innovación responsable, protección ambiental, bienestar social y regulación adecuada en el uso de tecnologías sobre organismos vivos."
         },
         {
-          "termino": "Fin de la supremacía militar estadounidense",
-          "descripcion": "El dominio militar de Estados Unidos enfrenta nuevos desafíos en un campo de batalla transformado por la tecnología."
+          "termino": "Expansión de la automatización y robótica en los servicios de asistencia personal y procesos",
+          "descripcion": "Refiere al crecimiento en el uso de tecnologías de automatización y robots en la prestación de servicios de asistencia personal y en la ejecución de diversos procesos. Esta expansión implica la incorporación de dispositivos y sistemas automatizados para realizar tareas que tradicionalmente requerían intervención humana, como la atención al cliente, cuidado de la salud, y administración de tareas domésticas o administrativas."
+        },
+        {
+          "termino": "Expansión de ecosistemas colaborativos de datos abiertos para IA",
+          "descripcion": "Creación de una plataforma en línea para el intercambio seguro y accesible de datos abiertos entre organizaciones y comunidades permitirá mejorar la eficacia de los algoritmos de inteligencia artificial (IA). Además, fomentará la colaboración y transparencia en el intercambio de datos, lo que permitirá la creación de modelos de IA más precisos y confiables que podrían tener un impacto positivo en áreas como la medicina, la industria y la agricultura."
+        },
+        {
+          "termino": "Desarrollo de laboratorios de innovación territorial",
+          "descripcion": "Espacios físicos o virtuales donde actores locales (gobiernos, empresas, academia y sociedad civil) colaboran para experimentar, diseñar, validar y escalar soluciones tecnológicas adaptadas a los desafíos y potencialidades del territorio."
+        },
+        {
+          "termino": "Masificación de la identidad digital para acceso a servicios",
+          "descripcion": "La masificación de la identidad digital permite acceso seguro a servicios, transacciones y ciudadanía digital, promoviendo inclusión financiera y social, eficiencia administrativa y confianza en plataformas, mediante infraestructura tecnológica, regulación adecuada y estándares de seguridad y privacidad."
         }
       ]
     },
-    "Inteligencia Artificial": {
-      "color": "#607D8B",
-      "terminos": [
+    "Política": {
+      "color": "#AB3FB5",
+      "riesgos": [
         {
-          "termino": "Surgimiento de la IA explicable",
-          "descripcion": "La IA explicable (XAI) surge como respuesta a la opacidad de los modelos generativos, permitiendo comprender y auditar sus decisiones."
+          "termino": "Geopolitización de recursos estratégicos",
+          "descripcion": "Concentración, explotación y/o restricción de la movilidad por parte de un estado, de bienes, conocimientos, servicios o tecnología críticos para el desarrollo humano con la intención de obtener una ventaja geopolítica."
         },
         {
-          "termino": "Fracaso en la adopción de la IA",
-          "descripcion": "El fracaso en la adopción de la IA se puede deber a regulaciones restrictivas, brechas digitales, resistencia laboral y preocupaciones éticas."
+          "termino": "Surgimiento de poderes demagógicos y populistas",
+          "descripcion": "Aparición o fortalecimiento de liderazgos políticos que, mediante discursos simplificadores, polarizantes y emocionalmente cargados, prometen soluciones inmediatas a problemas complejos, debilitando las instituciones, promoviendo el autoritarismo y erosionando las reglas del juego democrático."
         },
         {
-          "termino": "Surgimiento de la Inteligencia Artificial General",
-          "descripcion": "El desarrollo de la Inteligencia Artificial General marca un punto de inflexión en la relación entre humanos y tecnología, al crear un sistema con capacidades cognitivas superiores a las de cualquier ser humano."
+          "termino": "Transnacionalización de las organizaciones delictivas",
+          "descripcion": "Expansión de redes criminales que operan más allá de las fronteras nacionales, articulando actividades ilícitas como narcotráfico, trata de personas, minería ilegal, contrabando y lavado de dinero. Estas organizaciones aprovechan vacíos institucionales, debilidad del Estado y flujos globales para consolidar su influencia en territorios, economías y sistemas políticos."
         },
         {
-          "termino": "Desconfianza en la IA por fracasos emblemáticos",
-          "descripcion": "La inteligencia artificial, a pesar de su rápido avance, enfrenta una creciente desconfianza pública y regulatoria debido a fracasos emblemáticos en aplicaciones críticas."
+          "termino": "Desinstitucionalización y desbalance de los poderes del Estado",
+          "descripcion": "Debilitamiento progresivo de las normas, prácticas y estructuras que garantizan la autonomía y la interacción equilibrada entre los poderes Ejecutivo, Legislativo y Judicial. Este riesgo puede manifestarse en el uso arbitrario del poder, en la captura de instituciones por intereses particulares y en el colapso de los sistemas de pesos y contrapesos."
         },
         {
-          "termino": "Pérdida de control de la IA",
-          "descripcion": "El avance acelerado de la inteligencia artificial (IA) plantea el riesgo de que sistemas altamente autónomos operen fuera del control humano, generando consecuencias impredecibles."
+          "termino": "Uso de armas de destrucción masiva",
+          "descripcion": "Despliegue de tecnologías y materiales nucleares, químicos, biológicos y radiactivos generando crisis internacionales y potencial destrucción significativa."
         },
         {
-          "termino": "Control de contenidos e influencia con IA por agentes no autorizados",
-          "descripcion": "El uso malintencionado de inteligencia artificial por parte de actores no autorizados, como grupos extremistas o ciberdelincuentes, permite la manipulación masiva de contenidos en redes sociales, la creación de deepfakes y la propagación de desinformación."
+          "termino": "Profundización de las fallas del proceso de descentralización",
+          "descripcion": "Deterioro del proceso de transferencia de competencias, recursos y capacidades desde el gobierno central hacia los gobiernos subnacionales, debido a deficiencias en el diseño institucional, falta de capacidades de gestión local, conflictos de competencias o centralismo persistente. Esto impide una adecuada provisión de servicios públicos, limita el desarrollo territorial y profundiza las brechas regionales."
         },
         {
-          "termino": "Propagación de modelos de IA ultraeficientes y portátiles",
-          "descripcion": "La propagación de modelos de IA ultraeficientes y portátiles permite ejecutar tareas avanzadas sin depender de la nube, mejorando privacidad, velocidad y accesibilidad."
+          "termino": "Debilitamiento de la democracia",
+          "descripcion": "Riesgo de debilitamiento de la democracia por pérdida de confianza en las instituciones, desinformación o concentración de poder, afectando la gobernabilidad, la participación ciudadana y el Estado de derecho, y generando inestabilidad política y social."
         },
         {
-          "termino": "Carrera armamentística de la IA",
-          "descripcion": "La llamada “carrera armamentística de la IA” refleja una competencia geopolítica por el liderazgo tecnológico entre China, EE. UU. y la UE."
+          "termino": "Crisis de gobernabilidad nacional",
+          "descripcion": "Riesgo de crisis de gobernabilidad nacional por conflictos políticos, debilidad institucional o falta de consenso, afectando la toma de decisiones, la estabilidad del Estado y la implementación de políticas públicas, y generando incertidumbre económica y social."
+        },
+        {
+          "termino": "Crisis de representatividad política",
+          "descripcion": "Desconexión profunda entre la ciudadanía y sus representantes, generada por la percepción de que los partidos políticos y líderes no reflejan los intereses, necesidades o aspiraciones del electorado. Este fenómeno puede traducirse en baja participación política, rechazo de las instituciones formales, crecimiento de opciones antisistema y debilitamiento de la democracia representativa."
+        },
+        {
+          "termino": "Escalamiento de confrontaciones bélicas",
+          "descripcion": "Aparición de un conflicto armado, un enfrentamiento bélico o una guerra en la que dos o más naciones y/o grupos armados combaten."
+        },
+        {
+          "termino": "Debilitamiento de la cooperación multilateral y regional",
+          "descripcion": "Riesgo de debilitamiento de la cooperación multilateral y regional por tensiones diplomáticas e intereses divergentes, afectando la coordinación en políticas y la capacidad para enfrentar crisis globales, con impactos en la estabilidad política, el comercio y la gobernanza internacional."
+        }
+      ],
+      "oportunidades": [
+        {
+          "termino": "Desarrollo de plataformas y herramientas CivicTech",
+          "descripcion": "Refiere a la creación y mejora de tecnologías orientadas a empoderar a los ciudadanos en la participación cívica y mejorar la transparencia, eficiencia y rendición de cuentas en la gestión pública. Las plataformas y herramientas Civictech incluyen aplicaciones móviles, sitios web y otros recursos digitales que facilitan la interacción entre ciudadanos y gobiernos, promueven la participación en procesos políticos, y permiten la colaboración en la solución de problemas comunitarios."
+        },
+        {
+          "termino": "Digitalización y estandarización de datos públicos",
+          "descripcion": "Se refiere al proceso de convertir información y procesos de gestión pública en formatos digitales y estandarizar los datos recogidos por diferentes entidades gubernamentales para asegurar su interoperabilidad y accesibilidad."
+        },
+        {
+          "termino": "Fortalecimiento de pactos sociales multisectoriales",
+          "descripcion": "Construcción de acuerdos amplios y sostenibles entre el Estado, el sector privado, la sociedad civil y otros actores clave, orientados a resolver problemáticas complejas y construir una visión compartida de desarrollo."
+        },
+        {
+          "termino": "Implementación de la IA para acelerar los procesos públicos",
+          "descripcion": "Refiere al uso de tecnologías de inteligencia artificial para mejorar y agilizar las operaciones y servicios ofrecidos por entidades gubernamentales. Esta implementación puede incluir la automatización de tareas rutinarias, el análisis de grandes volúmenes de datos para la toma de decisiones, y la personalización de servicios para ciudadanos."
+        },
+        {
+          "termino": "Fortalecimiento de una descentralización efectiva y articulada",
+          "descripcion": "Impulso a una distribución equilibrada de competencias, recursos y capacidades entre los diferentes niveles de gobierno, con el fin de mejorar la prestación de servicios públicos, fomentar el desarrollo territorial y aumentar la legitimidad de las instituciones locales."
+        },
+        {
+          "termino": "Fortalecimiento de la participación y cultura democrática de las nuevas generaciones",
+          "descripcion": "El fortalecimiento de la participación y cultura democrática en jóvenes promueve educación cívica, compromiso político y participación activa, generando gobernanza sólida, legitimidad institucional y cohesión social, mediante políticas educativas, espacios ciudadanos e inclusión en la toma de decisiones."
+        },
+        {
+          "termino": "Fortalecimiento de capacidades estatales para la anticipación estratégica",
+          "descripcion": "El fortalecimiento de capacidades estatales para la anticipación estratégica implica desarrollar mecanismos para prever riesgos y tendencias, mejorando la eficacia de políticas públicas, resiliencia institucional y respuesta ante crisis, mediante sistemas de información, talento especializado y planificación prospectiva."
         }
       ]
     },
-    "Infraestructura y Ciudades": {
-      "color": "#616161",
-      "terminos": [
+    "Social": {
+      "color": "#E60202",
+      "riesgos": [
         {
-          "termino": "Normalización de robotaxis y taxis aéreos",
-          "descripcion": "Los robotaxis y taxis aéreos autónomos están en camino de transformar la movilidad urbana, ofreciendo transporte eficiente, rápido y sostenible en ciudades congestionadas."
+          "termino": "Agudización de la fragmentación social",
+          "descripcion": "Hace referencia al aumento de divisiones, tensiones y distancias entre grupos sociales, territorios, generaciones o comunidades, debido a desigualdades persistentes, desconfianza institucional, polarización, exclusión, discriminación o debilitamiento de vínculos colectivos, lo que puede afectar la cohesión social, la convivencia y la gobernabilidad."
         },
         {
-          "termino": "Normalización de ciudades submarinas",
-          "descripcion": "La normalización de ciudades submarinas plantea un nuevo modelo de habitabilidad autosostenible bajo el mar, impulsado por avances tecnológicos."
+          "termino": "Contagio masivo por enfermedades infecciosas",
+          "descripcion": "Propagación incontrolada de enfermedades infecciosas, como resultado de la resistencia a los antibióticos, antivirales y otros tratamientos, que ocasiona muertes masivas."
         },
         {
-          "termino": "Predominio de vehículos eléctricos",
-          "descripcion": "El predominio de vehículos eléctricos avanza con el fortalecimiento de cadenas de suministro propias."
+          "termino": "Expansión urbana desordenada e insostenible",
+          "descripcion": "Inadecuada o inexistente planificación de las ciudades, asociada a una dispersión urbana que genera desafíos sociales, ambientales y de salud."
         },
         {
-          "termino": "Colonias urbanas flotantes por cambio climático",
-          "descripcion": "Colonias urbanas flotantes son nuevas formas de asentamiento diseñadas para adaptarse al aumento del nivel del mar."
+          "termino": "Crisis del sistema educativo",
+          "descripcion": "Posibilidad de que el sistema educativo del país no sea capaz de satisfacer las necesidades y demandas de la sociedad, lo que podría limitar el desarrollo y el progreso del país."
         },
         {
-          "termino": "Conectividad territorial por transporte hipersónico",
-          "descripcion": "El uso de vehículos ultra rápidos reduce drásticamente los tiempos de viaje entre regiones."
+          "termino": "Exacerbación de conflictos sociales internos",
+          "descripcion": "Intensificación de problemas sociales y tensiones en una comunidad, sociedad o país debido a conflictos socioambientales, desigualdades económicas, polarización política, tensiones étnicas o religiosas, entre otros factores."
         },
         {
-          "termino": "Prohibición global del uso de combustibles fósiles",
-          "descripcion": "La prohibición global del uso de combustibles fósiles avanza como respuesta urgente a la crisis climática."
+          "termino": "Colapso del sistema de seguridad y protección social",
+          "descripcion": "Riesgo de colapso del sistema de seguridad y protección social por limitaciones fiscales, alta informalidad y debilidad institucional, afectando su capacidad de brindar cobertura oportuna y adecuada, y generando mayor vulnerabilidad, desigualdad y desprotección frente a riesgos sociales."
         },
         {
-          "termino": "Marca ciudad y construcción de confianza",
-          "descripcion": "La marca ciudad construye una identidad única que diferencia a una ciudad del resto, fomentando orgullo, pertenencia y proyección global."
+          "termino": "Crisis de seguridad alimentaria",
+          "descripcion": "Riesgo de crisis de seguridad alimentaria por interrupciones en la producción o distribución de alimentos, alza de precios o factores climáticos, afectando el acceso y disponibilidad, y generando desnutrición, pobreza y mayor vulnerabilidad en la población."
         },
         {
-          "termino": "Colapso del sistema energético global",
-          "descripcion": "El colapso del sistema energético global implica una caída generalizada en la producción, distribución y acceso a la energía."
+          "termino": "Déficit y alta vulnerabilidad de la infraestructura crítica",
+          "descripcion": "Falta de infraestructura resiliente y segura frente a desastres naturales, tecnológicos o antrópicos, como hospitales, escuelas, sistemas de transporte, agua y saneamiento."
+        },
+        {
+          "termino": "Radicalización del descontento político de las nuevas generaciones",
+          "descripcion": "Riesgo de radicalización del descontento político de las nuevas generaciones por exclusión, falta de oportunidades y desconfianza institucional, generando protestas intensas, polarización y posibles conflictos sociales que afectan la estabilidad política y la gobernabilidad."
+        },
+        {
+          "termino": "Agravamiento de los problemas de salud mental",
+          "descripcion": "Aumento de la incidencia de trastornos mentales, como la ansiedad y la depresión, en la población debido a la pandemia y otros factores relacionados con el cambio social, como la economía, el clima y la tecnología, lo que puede tener consecuencias negativas en la calidad de vida y el bienestar social."
+        },
+        {
+          "termino": "Exacerbación de la criminalidad y la violencia",
+          "descripcion": "Refiere al aumento o intensificación de las actividades criminales dentro de una sociedad. Este fenómeno puede ser impulsado por factores como el desempleo, la desigualdad económica, la inestabilidad política, y la falta de efectividad en las políticas de seguridad pública."
+        },
+        {
+          "termino": "Rezago en capacidades y alfabetización digital",
+          "descripcion": "Persistencia de brechas significativas en el acceso, uso y aprovechamiento de tecnologías digitales por parte de diversos grupos de la población, especialmente en zonas rurales, personas adultas mayores y sectores de bajos ingresos."
+        },
+        {
+          "termino": "Migración y desplazamiento involuntario",
+          "descripcion": "Migración y desplazamiento involuntario por conflictos, desastres o crisis, que afecta la cohesión social, el acceso a servicios y la estabilidad comunitaria, y genera impactos en seguridad, salud e integración, asociado a vulnerabilidad, falta de planificación y débil protección de derechos."
+        }
+      ],
+      "oportunidades": [
+        {
+          "termino": "Transformación acelerada de la educación con IA",
+          "descripcion": "Transformación acelerada de la educación por la IA, que modifica métodos de enseñanza y aprendizaje, afecta la calidad y equidad educativa, y genera brechas en el acceso y uso de tecnologías, asociada a cambios tecnológicos rápidos y limitada adaptación institucional."
+        },
+        {
+          "termino": "Fortalecimiento de ciudades intermedias para un desarrollo territorial policéntrico",
+          "descripcion": "Modelo de desarrollo urbano que promueve el fortalecimiento de ciudades intermedias y la distribución territorial equilibrada de funciones económicas, sociales y administrativas."
+        },
+        {
+          "termino": "Expansión de la salud digital",
+          "descripcion": "Impulso del uso de tecnologías digitales para transformar la atención en salud, incluyendo la telemedicina, los historiales clínicos electrónicos, la inteligencia artificial para el diagnóstico, la salud móvil y las aplicaciones de monitoreo remoto."
+        },
+        {
+          "termino": "Fortalecimiento de habilidades STEM en el sistema educativo",
+          "descripcion": "Refiere al fomento y la integración sistemática de las disciplinas de Ciencia, Tecnología, Ingeniería y Matemáticas (STEM, por sus siglas en inglés) en los programas educativos. Este desarrollo se centra en preparar a los estudiantes con las competencias y conocimientos necesarios para comprender y aplicar principios científicos y tecnológicos, resolver problemas complejos y fomentar la innovación."
+        },
+        {
+          "termino": "Fortalecimiento de la innovación y desarrollo de vacunas frente a enfermedades transmisibles",
+          "descripcion": "Posibilidad de optimizar la investigación y el desarrollo de nuevas vacunas contra enfermedades infecciosas, incluyendo virus y bacterias, gracias a los avances tecnológicos y científicos en el campo de la biotecnología y la genómica."
+        },
+        {
+          "termino": "Innovación biomédica ética para el tratamiento de enfermedades con tecnologías avanzadas",
+          "descripcion": "La innovación biomédica ética para tratar enfermedades implica desarrollar tecnologías avanzadas con criterios de seguridad, equidad y regulación, mejorando diagnósticos y terapias, promoviendo acceso justo, protección de pacientes y avances científicos responsables en salud."
+        },
+        {
+          "termino": "Desarrollo de ecosistemas estudiantiles colaborativos de aprendizaje digital en la nube",
+          "descripcion": "Uso de plataformas de tecnología en la nube que permiten a los estudiantes trabajar juntos en proyectos de manera más eficiente y efectiva, independientemente de su ubicación geográfica."
+        },
+        {
+          "termino": "Reconversión laboral para empleos verdes y digitales",
+          "descripcion": "La reconversión laboral para empleos verdes y digitales implica capacitar y adaptar la fuerza laboral hacia sectores sostenibles y tecnológicos, mejorando empleabilidad, productividad y resiliencia económica, mediante formación continua, innovación y alineación con nuevas demandas del mercado laboral."
+        },
+        {
+          "termino": "Capitalización del talento migrante ",
+          "descripcion": "La capitalización del talento migrante aprovecha habilidades y experiencias de migrantes para impulsar innovación, productividad e integración social, mediante políticas de inclusión, reconocimiento de competencias y entornos que favorezcan su participación activa en la economía."
+        },
+        {
+          "termino": "Focalización inteligente de la protección social",
+          "descripcion": "La optimización de recursos y beneficios sociales mediante datos y algoritmos mejora la focalización del gasto público, reduce desigualdades y aumenta la efectividad de programas, mediante ciencia de datos, integración tecnológica y enfoques éticos en la gestión pública."
         }
       ]
     },
-    "Telecomunicaciones y Ciberseguridad": {
-      "color": "#00ACC1",
-      "terminos": [
+    "Ambiental": {
+      "color": "#4CAF50",
+      "riesgos": [
         {
-          "termino": "Despegue de redes 6G e hiperconectividad",
-          "descripcion": "La llegada de las redes 6G marca un salto exponencial en la velocidad y capacidad de conexión, con velocidades hasta 500 veces más rápidas que el 5G."
+          "termino": "Colapso de los ecosistemas",
+          "descripcion": "Consecuencias irreversibles para el ambiente, así como para los bienes y servicios que los ecosistemas proporcionan a la sociedad, resultando en recursos severamente agotados para la humanidad."
         },
         {
-          "termino": "Ciberataque a gran escala",
-          "descripcion": "Un ciberataque a gran escala podría colapsar infraestructuras críticas, paralizar gobiernos y provocar una crisis global."
+          "termino": "Crisis de recursos naturales",
+          "descripcion": "Amenaza de agotamiento, escasez o degradación de recursos esenciales como agua, alimentos, suelo, energía y biodiversidad, debido a factores como el crecimiento poblacional, la urbanización descontrolada, la agricultura insostenible, el cambio climático y la explotación irresponsable de recursos."
         },
         {
-          "termino": "Ruptura de ciberseguridad con capacidades cuánticas",
-          "descripcion": "La computación cuántica podría romper la encriptación actual, exponiendo datos críticos y sistemas globales."
+          "termino": "Fenómenos naturales y meteorológicos extremos",
+          "descripcion": "Destrucción o daños graves a la infraestructura y/o daños ambientales, así como pérdida de vidas humanas, causados por desastres geofísicos (terremotos, actividad volcánica, deslizamientos de tierra, tsunamis, etc.)."
         },
         {
-          "termino": "Fin de la Internet abierta",
-          "descripcion": "La expansión de la IA amenaza la apertura de internet, impulsando bloqueos, restricciones y paywalls."
+          "termino": "Incremento de la contaminación del aire en áreas urbanas",
+          "descripcion": "Aumento sostenido de la concentración de contaminantes atmosféricos (como material particulado, dióxido de nitrógeno, ozono troposférico, entre otros) en zonas urbanas, generado por la actividad vehicular, industrial y doméstica."
         },
         {
-          "termino": "Hackeo masivo de plataformas educativas nacionales",
-          "descripcion": "Un hackeo masivo a plataformas educativas nacionales expondría datos sensibles, paralizaría servicios académicos y facilitaría extorsiones o espionaje."
+          "termino": "Daños ambientales a gran escala causados por el hombre",
+          "descripcion": "Fracaso en prevenir grandes daños y desastres causados por el hombre (como derrames de petróleo, contaminación radiactiva o deforestación), que generan daños a las personas, la infraestructura, la propiedad, la actividad económica y el ambiente."
         },
         {
-          "termino": "Caída de grandes plataformas tecnológicas",
-          "descripcion": "Una falla crítica en el sistema de enrutamiento global puede provocar la caída masiva de plataformas tecnológicas como Google, Spotify, Amazon y servicios bancarios, afectando a millones de usuarios."
+          "termino": "Desertificación y degradación de suelos en zonas agrícolas",
+          "descripcion": "Proceso de degradación progresiva del suelo en áreas agrícolas, provocado por la sobreexplotación de los recursos, la deforestación, el uso inadecuado de técnicas agrícolas y los efectos del cambio climático, lo cual reduce la productividad de la tierra, aumenta la inseguridad alimentaria y contribuye a la migración forzada."
         },
         {
-          "termino": "Colapso de Internet",
-          "descripcion": "Un colapso total de internet desencadenaría caos global al paralizar comunicaciones, servicios, economía y gobiernos."
+          "termino": "Crisis de seguridad energética",
+          "descripcion": "Riesgo de interrupciones prolongadas en el suministro de energía debido a la dependencia de fuentes no renovables, conflictos geopolíticos, vulnerabilidades en la infraestructura energética, falta de inversión en energías limpias o desequilibrios entre la oferta y la demanda."
+        },
+        {
+          "termino": "Superación de umbrales ecológicos críticos",
+          "descripcion": "Riesgo de que los ecosistemas superen su capacidad de recuperación por presión humana y cambios ambientales, provocando pérdida de biodiversidad y afectando agua, seguridad alimentaria y estabilidad climática, vinculado a sobreexplotación, mala gestión y falta de políticas adecuadas."
+        },
+        {
+          "termino": "Inseguridad hídrica por debilitamiento de la gobernanza del agua",
+          "descripcion": "Riesgo de que la gestión de los recursos hídricos se vea afectada por falta de coordinación institucional y marcos normativos insuficientes, comprometiendo disponibilidad, calidad y acceso al agua, con impactos en salud, agricultura, industria y resiliencia frente a eventos extremos."
         }
-      ]
-    },
-    "Innovaciones Disruptivas y Fabricación Avanzada": {
-      "color": "#9C27B0",
-      "terminos": [
+      ],
+      "oportunidades": [
         {
-          "termino": "Plena digitalización del mundo real al mundo virtual",
-          "descripcion": "La digitalización total permite trasladar actividades humanas al entorno virtual mediante XR, IA, IoT y computación avanzada. Surgen ciudades, economías y sociedades digitales hiperrealistas, expandiendo el metaverso."
+          "termino": "Desarrollo de la industria de fertilizantes naturales",
+          "descripcion": "Promoción de prácticas agrícolas sostenibles y respetuosas con el medio ambiente a través del uso de fertilizantes naturales. Los fertilizantes naturales son aquellos que se producen a partir de recursos naturales, como estiércol, compost, algas, lodos de depuradoras, entre otros. Estos fertilizantes no contienen productos químicos tóxicos ni generan residuos peligrosos para el medioambiente, lo que los hace más sostenibles y seguros para el uso en la agricultura."
         },
         {
-          "termino": "Normalización de la computación espacial",
-          "descripcion": "La computación espacial, al integrar IA, realidad aumentada y sensores en tiempo real, permite fusionar el mundo físico y digital."
+          "termino": "Impulso de infraestructura verde urbana como motor de sostenibilidad",
+          "descripcion": "Promoción del desarrollo de espacios urbanos que integran soluciones basadas en la naturaleza, como techos y muros verdes, parques urbanos, sistemas de drenaje sostenibles y corredores ecológicos. Estas infraestructuras mejoran la calidad del aire, reducen el efecto de isla de calor, fortalecen la biodiversidad urbana, y contribuyen a la adaptación y mitigación del cambio climático en las ciudades."
         },
         {
-          "termino": "Mayor implementación de la manufactura aditiva 4D",
-          "descripcion": "La manufactura aditiva 4D permite crear objetos que se transforman con estímulos como temperatura o humedad."
+          "termino": "Expansión de infraestructura habilitante para electromovilidad",
+          "descripcion": "Desarrollo y despliegue de infraestructura necesaria para el uso de vehículos eléctricos, como estaciones de carga, redes eléctricas adecuadas y sistemas de gestión energética, para facilitar la adopción de la electromovilidad y reducir emisiones."
         },
         {
-          "termino": "Uso generalizado de implantes neuronales",
-          "descripcion": "Los implantes neuronales, que inicialmente se concibieron como un mecanismo para facilitar la recuperación de capacidades en personas con parálisis o enfermedades neurológicas, se convierten en una tecnología de uso común."
+          "termino": "Mayor participación de energías renovables en la matriz energética",
+          "descripcion": "Incremento del uso de fuentes de energía renovable, como solar, eólica e hidráulica, dentro de la matriz energética, con el objetivo de reducir la dependencia de combustibles fósiles, disminuir emisiones y promover un sistema energético más sostenible."
         },
         {
-          "termino": "Impresión 3D aplicada a la industria de la construcción",
-          "descripcion": "La impresión 3D en la construcción permite edificar de forma rápida, automatizada y sostenible, transformando el acceso a la vivienda y las infraestructuras."
+          "termino": "Fortalecimiento de sistemas de alerta temprana para la gestión del riesgo de desastres",
+          "descripcion": "Mejora y consolidación de sistemas que permiten detectar, monitorear y comunicar oportunamente riesgos de desastres, con el fin de reducir impactos en la población, la infraestructura y la economía mediante una respuesta rápida y coordinada."
         },
         {
-          "termino": "Normalización de la robótica humanoide",
-          "descripcion": "La normalización de la robótica humanoide transforma industrias al integrar máquinas que imitan comportamientos humanos en tareas complejas."
+          "termino": "Mayor eficiencia en el uso del agua mediante innovación y tecnología",
+          "descripcion": "Uso de tecnologías avanzadas para optimizar la gestión del agua y reducir su consumo. La implementación de tecnologías eficientes en el uso del agua puede permitir una mejor gestión y conservación de los recursos hídricos, reducir los costos de operación, mejorar la calidad del agua, y aumentar la sostenibilidad de las actividades económicas que dependen del uso del agua."
         },
         {
-          "termino": "Revelación de secretos ancestrales mediante tecnologías avanzadas",
-          "descripcion": "La revelación de secretos ancestrales mediante tecnologías avanzadas permite descifrar textos históricos, esto redefine la comprensión de civilizaciones antiguas."
+          "termino": "Restauración y manejo sostenible de bosques con valor económico y ambiental",
+          "descripcion": "Recuperación y gestión sostenible de bosques que generan beneficios económicos y ambientales, mediante prácticas que conservan la biodiversidad, regulan el clima y permiten el aprovechamiento responsable de recursos, contribuyendo al desarrollo local y la mitigación del cambio climático."
         },
         {
-          "termino": "Despegue de aplicaciones de la teletransportación cuántica",
-          "descripcion": "El despegue de la teletransportación cuántica permite transferir información entre partículas entrelazadas sin conexión física, abriendo paso a redes de comunicación ultraseguras y nuevas formas de computación."
+          "termino": "Captura, uso y valorización de carbono en actividades productivas",
+          "descripcion": "Posibilidad de capturar el dióxido de carbono (CO₂) emitido por procesos industriales y utilizarlo para crear productos de valor añadido, como materiales de construcción, combustibles sintéticos y productos químicos."
         },
         {
-          "termino": "Normalización de la computación cuántica",
-          "descripcion": "La computación cuántica, basada en fenómenos como la superposición y el entrelazamiento, comienza a integrarse como herramienta clave en sectores estratégicos, desde la criptografía hasta la farmacología. Su uso generalizado promete resolver problemas imposibles para los ordenadores clásicos, aunque aún enfrenta retos técnicos antes de una adopción masiva."
+          "termino": "Desarrollo de la economía azul con conservación productiva costero-marina",
+          "descripcion": "Impulso de actividades económicas sostenibles en zonas costeras y marinas, promoviendo el uso responsable de recursos, la conservación de ecosistemas y el desarrollo productivo, para generar empleo, proteger la biodiversidad y fortalecer la resiliencia ambiental."
         },
         {
-          "termino": "Conectividad neuronal global",
-          "descripcion": "Mentes humanas conectadas a una red global de conocimiento transformaría la educación y la identidad."
+          "termino": "Expansión de incentivos económicos para la biodiversidad",
+          "descripcion": "Ampliación de mecanismos económicos que promueven la conservación y uso sostenible de la biodiversidad, como pagos por servicios ecosistémicos o incentivos fiscales, para proteger ecosistemas, generar beneficios económicos y fomentar la participación de actores públicos y privados."
         },
         {
-          "termino": "Nuevos materiales sostenibles",
-          "descripcion": "Están diseñados para ser reciclables, biodegradables o de bajo consumo energético."
-        },
-        {
-          "termino": "Surgimiento de computadoras biológicas basada en neuronas humanas (CL1)",
-          "descripcion": "Surge una nueva era con computadoras biológicas como la CL1, que usan neuronas humanas cultivadas para procesar información."
-        }
-      ]
-    },
-    "Física y Espacio Exterior": {
-      "color": "#1A237E",
-      "terminos": [
-        {
-          "termino": "Gran tormenta solar",
-          "descripcion": "Una gran tormenta solar es un evento extremo del clima espacial."
-        },
-        {
-          "termino": "Despegue de la minería espacial para explotación de recursos",
-          "descripcion": "La minería espacial se convierte en una industria viable con la extracción de metales raros, agua y otros recursos de asteroides y de la Luna."
-        },
-        {
-          "termino": "Normalización de la tecnología espacial (turismo, minería y asentamientos espaciales)",
-          "descripcion": "La normalización de la tecnología espacial impulsa una nueva etapa de expansión humana con turismo orbital, minería extraterrestre y asentamientos en la Luna y Marte."
-        },
-        {
-          "termino": "Hibernación humana en la era espacial",
-          "descripcion": "La hibernación humana emerge como tecnología clave para la era espacial, al permitir viajes largos con menos recursos y menor deterioro físico."
-        },
-        {
-          "termino": "Descontrol de satélites: incremento de colisiones por basura espacial",
-          "descripcion": "El descontrol del tráfico satelital y la acumulación de basura espacial elevan el riesgo de colisiones en órbita, amenazando servicios esenciales y futuras misiones."
-        },
-        {
-          "termino": "Debilitamiento del campo magnético de la Tierra",
-          "descripcion": "El debilitamiento del campo magnético terrestre aumenta la exposición a radiación solar, amenazando satélites, redes eléctricas y sistemas de navegación."
-        },
-        {
-          "termino": "Colisión de asteroides y cometas",
-          "descripcion": "La colisión de un asteroide o cometa podría provocar catástrofes globales como extinciones masivas y desastres climáticos."
-        },
-        {
-          "termino": "Amenaza por explosiones de supernovas y estallidos de rayos gamma",
-          "descripcion": "Explosiones de supernovas o estallidos de rayos gamma cercanos podrían destruir la capa de ozono y exponer la Tierra a radiación letal."
-        },
-        {
-          "termino": "Fallo crítico en un acelerador de partículas",
-          "descripcion": "Un fallo crítico en un acelerador de partículas podría generar fenómenos extremos como microagujeros negros."
+          "termino": "Fomento de la economía circular",
+          "descripcion": "Promoción de un modelo económico que reduce, reutiliza y recicla recursos, minimizando residuos y optimizando el uso de materiales, para disminuir impactos ambientales, mejorar la eficiencia productiva y avanzar hacia un desarrollo sostenible."
         }
       ]
     }
